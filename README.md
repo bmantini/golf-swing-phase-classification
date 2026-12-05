@@ -11,7 +11,7 @@ PyTorch implementation comparing a frozen ResNet-50 baseline (**30.64%** test ac
 
 ## Dataset Description & Access
 Per project guidelines, the raw dataset is not included in this repository.
-- **Direct Download (OneDrive):** `
+- **Direct Download (OneDrive):** `https://myerauedu-my.sharepoint.com/:f:/g/personal/mantinib_my_erau_edu/IgCcjiCsVbR9TYyJGMXBlcuSAawfudKRxcD30V05Qa0_0as?e=JNHRZ8'
 - **Original Public Source (Kaggle):** `[https://www.kaggle.com/datasets/marcmarais/golfdb-entire-image](https://www.kaggle.com/datasets/marcmarais/golfdb-entire-image)`
 - **Dataset Details:** Pre-extracted GolfDB key-frame dataset (derived from McNally et al., *"GolfDB: A Video Database for Golf Swing Sequencing,"* CVPR Workshops, 2019). Contains 11,198 labeled RGB images stored as NumPy arrays of shape `(11198, 30, 30, 3)` evenly balanced across 8 swing phases:
   - `0`: Toe-up
